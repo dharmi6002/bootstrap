@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    border: 5px solid rgb(52, 186, 52);
+    height: 50px;
+}
+.row
+{
+    border: 3px double rgb(42, 65, 6);
+}
+.col{
+    border: 1px solid yellowgreen;
+}
